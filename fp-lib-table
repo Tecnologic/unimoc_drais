@@ -1,0 +1,3 @@
+(fp_lib_table
+  (lib (name drais)(type KiCad)(uri ${KIPRJMOD}/footprints/drais.pretty)(options "")(descr "Own footprints; the rest from the KiCad 10 standard libraries, as in unimoc_jacobi"))
+)
