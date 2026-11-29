@@ -77,3 +77,11 @@ the KiCad standard libraries, as in
 `datasheets/`, the enclosure in `mechanical/enclosure/`, the JLCPCB data in
 `production/jlcpcb/`. The rules for schematics and layout are in
 `AGENTS.md`.
+
+## License
+
+The hardware design (schematics, layout, footprints, production data and
+the enclosure) is released under the CERN Open Hardware Licence Version 2 -
+Permissive (CERN-OHL-P-2.0), see `LICENSE`. The firmware in the unimoc
+repository is Apache-2.0. Datasheets in `datasheets/` belong to their
+manufacturers and are not covered.
