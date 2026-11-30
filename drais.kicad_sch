@@ -1,0 +1,1428 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "576b9f60-9ee2-52c8-a971-1cfa1b9ee88d")
+	(paper "A4")
+	(title_block
+		(title "Drais: pedal unit")
+		(date "2026-11-30")
+		(rev "0.1")
+		(company "UNIMOC")
+		(comment 1 "unimoc cart: drive and brake pedal on Cyphal/CAN FD")
+	)
+	(lib_symbols)
+	(wire
+		(pts (xy 132.08 41.91) (xy 129.54 41.91))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b96c220-b2ea-5c05-8133-31958a0d1918")
+	)
+	(label "DRIVE_PEDAL"
+		(at 129.54 41.91 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "de1b7087-9506-577a-a58d-c94cf2395fa3")
+	)
+	(wire
+		(pts (xy 132.08 44.45) (xy 129.54 44.45))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00ac53f1-e2db-5a47-889b-aa9e94bc1606")
+	)
+	(label "DRIVE_PEDAL_5V"
+		(at 129.54 44.45 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9ed595f0-8e0a-5e6a-8589-b66878f7ad15")
+	)
+	(wire
+		(pts (xy 132.08 46.99) (xy 129.54 46.99))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "479479cd-ff41-537f-935c-d545687c805d")
+	)
+	(label "DRIVE_PEDAL_EN"
+		(at 129.54 46.99 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3907a14a-4141-52b3-8c19-247243056b16")
+	)
+	(wire
+		(pts (xy 132.08 49.53) (xy 129.54 49.53))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a683ee7-923a-5742-9185-8f36aa05da06")
+	)
+	(label "BRAKE_PEDAL"
+		(at 129.54 49.53 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2e57d418-5e97-5bb6-969d-fdf157f0ef6f")
+	)
+	(wire
+		(pts (xy 132.08 52.07) (xy 129.54 52.07))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08b8c355-1f8f-5d58-9d90-578432780945")
+	)
+	(label "BRAKE_PEDAL_5V"
+		(at 129.54 52.07 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d56464df-15d4-5ce8-9d07-51718a7e4bcd")
+	)
+	(wire
+		(pts (xy 132.08 54.61) (xy 129.54 54.61))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19545c47-97b9-5158-b229-8541a1fb88da")
+	)
+	(label "BRAKE_PEDAL_EN"
+		(at 129.54 54.61 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5da1edd8-6118-5b71-923e-bf14007fe2a6")
+	)
+	(wire
+		(pts (xy 132.08 57.15) (xy 129.54 57.15))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "618314dd-f661-562e-afa9-310bd91996c7")
+	)
+	(label "VIN_SENSE"
+		(at 129.54 57.15 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f121047f-9d6c-5e91-ab01-4ce055d925f9")
+	)
+	(wire
+		(pts (xy 172.72 41.91) (xy 175.26 41.91))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5121306-f37b-50ff-be86-16f3e35ab6fe")
+	)
+	(label "CAN_TX"
+		(at 175.26 41.91 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5facdc38-d454-5470-8bdf-304e00199e87")
+	)
+	(wire
+		(pts (xy 172.72 44.45) (xy 175.26 44.45))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c6b60fe-cf2e-5978-862b-cfc01c2ee95f")
+	)
+	(label "CAN_RX"
+		(at 175.26 44.45 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "853dca34-9372-5e99-a2a0-4a62be802a76")
+	)
+	(wire
+		(pts (xy 172.72 46.99) (xy 175.26 46.99))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "907d9f54-5232-5e9d-b1f0-e439f976e812")
+	)
+	(label "CAN_STB"
+		(at 175.26 46.99 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1f06c469-9b6e-5104-96aa-dc4c07a480ef")
+	)
+	(wire
+		(pts (xy 172.72 49.53) (xy 175.26 49.53))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0d00c21-b35d-5127-a55b-4759ba113b4c")
+	)
+	(label "USB_DP"
+		(at 175.26 49.53 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3e8337a8-690a-528a-9114-79230de8119c")
+	)
+	(wire
+		(pts (xy 172.72 52.07) (xy 175.26 52.07))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5b178bb-1792-5637-974b-5d6ca70a8dd6")
+	)
+	(label "USB_DM"
+		(at 175.26 52.07 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "55b40574-11b3-54b0-8a7a-7b0ad2df265a")
+	)
+	(wire
+		(pts (xy 172.72 54.61) (xy 175.26 54.61))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01ddfb1c-9d04-5f5c-b5d8-d1f3223d86b5")
+	)
+	(label "SWDIO"
+		(at 175.26 54.61 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fda61409-6c16-537b-965f-7088daf72ec3")
+	)
+	(wire
+		(pts (xy 172.72 57.15) (xy 175.26 57.15))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e728adcd-b7d9-504c-ae3b-f53ab9e5a388")
+	)
+	(label "SWCLK"
+		(at 175.26 57.15 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0608fbc9-881f-5204-b29d-dbca95ca18e1")
+	)
+	(wire
+		(pts (xy 172.72 59.69) (xy 175.26 59.69))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a04f44de-e226-550c-8113-b51444657609")
+	)
+	(label "SWO"
+		(at 175.26 59.69 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "09dd4082-4980-53a9-a0a2-2d6fd5a2a4ce")
+	)
+	(wire
+		(pts (xy 172.72 62.23) (xy 175.26 62.23))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ac34cda-28a0-5444-a1c3-c030976270b0")
+	)
+	(label "NRST"
+		(at 175.26 62.23 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "86073ba2-b605-5546-bd72-e65bc52e7162")
+	)
+	(wire
+		(pts (xy 172.72 64.77) (xy 175.26 64.77))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc92e298-66ca-5da6-9776-869adfa37513")
+	)
+	(label "LED_RUN"
+		(at 175.26 64.77 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e8fb2f28-69d0-5a4f-b8d5-f9b7ecc07e0d")
+	)
+	(wire
+		(pts (xy 172.72 67.31) (xy 175.26 67.31))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8acfdc3e-1247-5d39-8063-5296d88a7b25")
+	)
+	(label "LED_ERROR"
+		(at 175.26 67.31 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "963cee26-5284-538f-90b9-f3d4b9dd6e5e")
+	)
+	(wire
+		(pts (xy 172.72 69.85) (xy 175.26 69.85))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6718e4c-489e-57d3-95f0-fbe32246b639")
+	)
+	(label "LED_CAN"
+		(at 175.26 69.85 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "441e19e4-6041-5c58-adc0-0a4ea5b89231")
+	)
+	(sheet
+		(at 132.08 38.1)
+		(size 40.64 50.8)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "65496a0a-5938-5d77-80f9-d25862fc56cc")
+		(property "Sheetname" "mcu"
+			(at 132.08 37.3884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "mcu.kicad_sch"
+			(at 132.08 89.4846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "DRIVE_PEDAL" input
+			(at 132.08 41.91 180)
+			(uuid "7ad51de0-8a4e-53fa-a68e-b7f7eb1b9c08")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DRIVE_PEDAL_5V" input
+			(at 132.08 44.45 180)
+			(uuid "1ecd95f7-cd66-53f8-84dc-bbd73c7f6098")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DRIVE_PEDAL_EN" output
+			(at 132.08 46.99 180)
+			(uuid "aa70fcc9-29a6-59d9-bf83-2ddc160117d8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BRAKE_PEDAL" input
+			(at 132.08 49.53 180)
+			(uuid "5cf6e005-9305-5582-8ad9-9db9ec17a816")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BRAKE_PEDAL_5V" input
+			(at 132.08 52.07 180)
+			(uuid "9924a263-8021-57c6-aa1e-28f02cdd74eb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BRAKE_PEDAL_EN" output
+			(at 132.08 54.61 180)
+			(uuid "4a71fc14-ddc8-56bb-9dbc-6323b817c252")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VIN_SENSE" input
+			(at 132.08 57.15 180)
+			(uuid "fe3006d0-6550-52a1-b6a2-ea00c0ae5a79")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CAN_TX" output
+			(at 172.72 41.91 0)
+			(uuid "8fc19335-bcbf-5115-ab10-069799ade1d1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CAN_RX" input
+			(at 172.72 44.45 0)
+			(uuid "5f9a83e7-690f-53b3-8628-daf447325a5c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CAN_STB" output
+			(at 172.72 46.99 0)
+			(uuid "af564292-8950-5e7c-8e6b-d40b513022cd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_DP" bidirectional
+			(at 172.72 49.53 0)
+			(uuid "bb9efec3-9154-5087-92ae-c79d6ad4203f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_DM" bidirectional
+			(at 172.72 52.07 0)
+			(uuid "7f40e425-2659-53b5-9fd2-d3c8b2fedf6b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SWDIO" bidirectional
+			(at 172.72 54.61 0)
+			(uuid "811e1046-a849-56fe-93fe-bf52309ab7aa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SWCLK" bidirectional
+			(at 172.72 57.15 0)
+			(uuid "ab6b7ac1-be69-5764-8613-c4ada3bf5d7e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SWO" output
+			(at 172.72 59.69 0)
+			(uuid "4ace8b66-97e3-56ee-9335-330f4eb573b1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "NRST" bidirectional
+			(at 172.72 62.23 0)
+			(uuid "f3b463eb-1e70-5177-99ec-becd073f6f1c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED_RUN" output
+			(at 172.72 64.77 0)
+			(uuid "372a9ebd-5534-5780-b874-4616b37655a9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED_ERROR" output
+			(at 172.72 67.31 0)
+			(uuid "34570899-f446-50f2-bfe4-4bbb06238911")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED_CAN" output
+			(at 172.72 69.85 0)
+			(uuid "367aa238-2fc8-5e61-865e-20a089a824fe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "drais"
+				(path "/576b9f60-9ee2-52c8-a971-1cfa1b9ee88d"
+					(page "2")
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 76.2 120.65) (xy 78.74 120.65))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00470d80-0f26-562d-a3bc-55165589df98")
+	)
+	(label "VIN_SENSE"
+		(at 78.74 120.65 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "27ac5aea-372d-56b1-b4d2-c44f1b9cc72e")
+	)
+	(sheet
+		(at 40.64 116.84)
+		(size 35.56 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "22255bcd-df7d-5dbc-a5a3-395dda86497c")
+		(property "Sheetname" "power_supply"
+			(at 40.64 116.1284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power_supply.kicad_sch"
+			(at 40.64 130.1246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "VIN_SENSE" output
+			(at 76.2 120.65 0)
+			(uuid "aa049231-8021-52bd-a5f7-d8b9fad314ca")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "drais"
+				(path "/576b9f60-9ee2-52c8-a971-1cfa1b9ee88d"
+					(page "3")
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 215.9 41.91) (xy 213.36 41.91))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01c0d902-53b1-52aa-851d-3b85f5a6401e")
+	)
+	(label "CAN_TX"
+		(at 213.36 41.91 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d17e2aa6-e000-5996-ad54-4603ab35139b")
+	)
+	(wire
+		(pts (xy 215.9 44.45) (xy 213.36 44.45))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee2b9665-4d3f-53da-b17c-17f5584e4e71")
+	)
+	(label "CAN_RX"
+		(at 213.36 44.45 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7816e1a5-973f-58b3-aa22-055107bf6158")
+	)
+	(wire
+		(pts (xy 215.9 46.99) (xy 213.36 46.99))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7829fd7e-3d6f-58f3-9dc8-e430ece5b390")
+	)
+	(label "CAN_STB"
+		(at 213.36 46.99 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1c9d2baa-d9cd-547e-b9c3-34ff3cdc4317")
+	)
+	(sheet
+		(at 215.9 38.1)
+		(size 33.02 15.24)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "11738947-6341-5c75-a056-4988c2c1119b")
+		(property "Sheetname" "can"
+			(at 215.9 37.3884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "can.kicad_sch"
+			(at 215.9 53.9246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "CAN_TX" input
+			(at 215.9 41.91 180)
+			(uuid "e1706336-c529-568a-ba89-f7898122f38e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CAN_RX" output
+			(at 215.9 44.45 180)
+			(uuid "ee9f0d19-ed40-57fd-9e34-e84c7045b0aa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CAN_STB" input
+			(at 215.9 46.99 180)
+			(uuid "ca2b529b-0df2-52d5-8c5e-31c68313baa4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "drais"
+				(path "/576b9f60-9ee2-52c8-a971-1cfa1b9ee88d"
+					(page "4")
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 215.9 69.85) (xy 213.36 69.85))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e56730c-6685-5c02-845b-bdd1ed1ce1c1")
+	)
+	(label "USB_DP"
+		(at 213.36 69.85 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "81594c14-a647-595a-a05e-b6136d42e8a4")
+	)
+	(wire
+		(pts (xy 215.9 72.39) (xy 213.36 72.39))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9beec5d1-b1c7-5bc9-8127-a74bec604975")
+	)
+	(label "USB_DM"
+		(at 213.36 72.39 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "919465fb-f0e6-5d42-86b7-25aa10ca6778")
+	)
+	(wire
+		(pts (xy 215.9 74.93) (xy 213.36 74.93))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4f8187e-bd87-5da6-9a31-546293278483")
+	)
+	(label "SWDIO"
+		(at 213.36 74.93 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "52b94e77-028d-5f92-a1fa-499dfc94fd6e")
+	)
+	(wire
+		(pts (xy 215.9 77.47) (xy 213.36 77.47))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "761703b4-56ba-53c8-9590-ffab005b86da")
+	)
+	(label "SWCLK"
+		(at 213.36 77.47 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "376dbd26-14d6-5910-99a3-9b5f5b7d518f")
+	)
+	(wire
+		(pts (xy 215.9 80.01) (xy 213.36 80.01))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bee68ac0-8399-5c78-bf82-7e5370fd62f6")
+	)
+	(label "SWO"
+		(at 213.36 80.01 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "92d99d0a-f311-5c16-9855-a4603d197c75")
+	)
+	(wire
+		(pts (xy 215.9 82.55) (xy 213.36 82.55))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6228157d-3f61-5e70-a4bc-f63829f479d4")
+	)
+	(label "NRST"
+		(at 213.36 82.55 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "cfc1e7bf-e964-517f-8517-0102e2b6101e")
+	)
+	(wire
+		(pts (xy 215.9 85.09) (xy 213.36 85.09))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0598761-7ac9-526b-899c-3004856f4b16")
+	)
+	(label "LED_RUN"
+		(at 213.36 85.09 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4e970358-909d-5bb9-9765-593804b87ff2")
+	)
+	(wire
+		(pts (xy 215.9 87.63) (xy 213.36 87.63))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "018f2c01-dbe0-5713-8922-0cda7ba37420")
+	)
+	(label "LED_ERROR"
+		(at 213.36 87.63 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e0461317-a45e-530e-9a4a-d9f67dec7c64")
+	)
+	(wire
+		(pts (xy 215.9 90.17) (xy 213.36 90.17))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ffbb7b5-b0f6-5e19-8a0c-64ef9723198c")
+	)
+	(label "LED_CAN"
+		(at 213.36 90.17 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "47739554-1934-537a-8023-e3b8d6653b35")
+	)
+	(sheet
+		(at 215.9 66.04)
+		(size 33.02 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "0738e20e-042c-50f0-aeac-0c6bc3c36c90")
+		(property "Sheetname" "interfaces"
+			(at 215.9 65.3284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "interfaces.kicad_sch"
+			(at 215.9 94.5646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "USB_DP" bidirectional
+			(at 215.9 69.85 180)
+			(uuid "b60fb656-9144-57fd-9987-4ff928b1919f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_DM" bidirectional
+			(at 215.9 72.39 180)
+			(uuid "07741adc-0c10-5abf-879f-d19087725e16")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SWDIO" bidirectional
+			(at 215.9 74.93 180)
+			(uuid "324a1c58-d07d-5c43-bbf2-11d3595f3e2f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SWCLK" bidirectional
+			(at 215.9 77.47 180)
+			(uuid "2b7c4f25-7d08-59ad-a208-b1ff915a25c3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SWO" input
+			(at 215.9 80.01 180)
+			(uuid "1e5c1be7-71db-5166-8ced-bfe3b6f35d0e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "NRST" bidirectional
+			(at 215.9 82.55 180)
+			(uuid "30cf48a2-4bfc-5d8d-b00a-ff91f495726f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LED_RUN" input
+			(at 215.9 85.09 180)
+			(uuid "813ab104-6691-5719-a12f-84ba3402b79e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LED_ERROR" input
+			(at 215.9 87.63 180)
+			(uuid "227e198f-e55e-5ca3-8409-40ec61be16ee")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LED_CAN" input
+			(at 215.9 90.17 180)
+			(uuid "23f029e0-14d4-56a7-a6c8-747309f1f286")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "drais"
+				(path "/576b9f60-9ee2-52c8-a971-1cfa1b9ee88d"
+					(page "5")
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 76.2 41.91) (xy 78.74 41.91))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64d1af50-5af5-5043-92bb-5976ca811939")
+	)
+	(label "DRIVE_PEDAL"
+		(at 78.74 41.91 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f0f12fae-d515-584d-8b13-c469c27add5d")
+	)
+	(wire
+		(pts (xy 76.2 44.45) (xy 78.74 44.45))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a9b4756-c779-5039-870e-08f6690d5749")
+	)
+	(label "DRIVE_PEDAL_5V"
+		(at 78.74 44.45 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fde8d908-c268-53b4-b560-08bc0472f4fd")
+	)
+	(wire
+		(pts (xy 76.2 46.99) (xy 78.74 46.99))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6925df4-a2a3-5015-8601-fe213643ecff")
+	)
+	(label "DRIVE_PEDAL_EN"
+		(at 78.74 46.99 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bc8362c7-6cd0-5376-8ca6-88ecc173cbfd")
+	)
+	(sheet
+		(at 40.64 38.1)
+		(size 35.56 17.78)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "d0cdcf9c-fc48-5064-84bb-f89a6e4dc48a")
+		(property "Sheetname" "pedal_drive"
+			(at 40.64 37.3884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "pedal.kicad_sch"
+			(at 40.64 56.4646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "SIG" output
+			(at 76.2 41.91 0)
+			(uuid "fed24255-b815-55ff-a7b1-6f9666441abe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SUPPLY" output
+			(at 76.2 44.45 0)
+			(uuid "849c6887-3d45-5e47-94da-b2674061595c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "EN" input
+			(at 76.2 46.99 0)
+			(uuid "b21aab19-2d2c-5635-8bbe-c88a61ef6205")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "drais"
+				(path "/576b9f60-9ee2-52c8-a971-1cfa1b9ee88d"
+					(page "6")
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 76.2 74.93) (xy 78.74 74.93))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aaaa29f1-eaa6-5847-b1ba-78b526d80853")
+	)
+	(label "BRAKE_PEDAL"
+		(at 78.74 74.93 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "38abe8de-2e73-56d4-8873-56d8cb119bce")
+	)
+	(wire
+		(pts (xy 76.2 77.47) (xy 78.74 77.47))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "828e110c-a1a0-5885-bf44-567c06e84fad")
+	)
+	(label "BRAKE_PEDAL_5V"
+		(at 78.74 77.47 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "70ac02d2-5cf0-5a27-8bd8-fbc339d77df1")
+	)
+	(wire
+		(pts (xy 76.2 80.01) (xy 78.74 80.01))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4595e5fe-442d-5e62-86d1-e93e484c3aa4")
+	)
+	(label "BRAKE_PEDAL_EN"
+		(at 78.74 80.01 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e0e35437-5423-59f8-ab65-6531a5dd1881")
+	)
+	(sheet
+		(at 40.64 71.12)
+		(size 35.56 17.78)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "194d840c-2c95-5380-baa1-6fb4c5352e21")
+		(property "Sheetname" "pedal_brake"
+			(at 40.64 70.4084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "pedal.kicad_sch"
+			(at 40.64 89.4846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "SIG" output
+			(at 76.2 74.93 0)
+			(uuid "9413aca7-c6f7-546b-afaf-f2681f374641")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SUPPLY" output
+			(at 76.2 77.47 0)
+			(uuid "14fc4ea5-6bf4-585d-aec1-05b435635002")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "EN" input
+			(at 76.2 80.01 0)
+			(uuid "8edcd153-9fa5-5ba5-ad0f-e5febb3814f8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "drais"
+				(path "/576b9f60-9ee2-52c8-a971-1cfa1b9ee88d"
+					(page "7")
+				)
+			)
+		)
+	)
+	(text "Drais: pedal unit of the unimoc cart"
+		(exclude_from_sim no)
+		(at 20.32 147.32 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "55f22b79-f33e-5538-ba42-80aae9022a4b")
+	)
+	(text "Reads the drive and the brake pedal (three-wire Hall sensors) and publishes unimoc.cart.PedalState\non Cyphal / CAN FD. Firmware: unimoc repository, board unimoc_drais (docs/zuse_plan.md, section 6).\n70 x 50 mm, two layers, all parts on the top side (0603 and larger), JLCPCB.\nSheets: pedal_drive and pedal_brake (one file, two instances), mcu, power_supply, can, interfaces.\nSupply: 12 V from the aux net; 3.3 V buck; one switched 5 V LDO per pedal sensor.\nPin changes are made here and in boards/unimoc/drais/unimoc_drais.dts."
+		(exclude_from_sim no)
+		(at 20.32 151.13 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "a708491f-2c4e-5de9-844c-441306b55117")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

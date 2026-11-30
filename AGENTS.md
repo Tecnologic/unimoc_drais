@@ -8,7 +8,8 @@ These rules apply to every schematic change, by humans and by agents.
 
 1. **Every sheet is A4.** No A3 or larger. If a sheet does not fit on A4, split it
    into more sheets (new sheets are welcome).
-2. **Hierarchy follows the functions.** `drais` -> mcu, power_supply, can, pedals.
+2. **Hierarchy follows the functions.** `drais` -> pedal_drive and pedal_brake (two
+   instances of `pedal.kicad_sch`), mcu, power_supply, can, interfaces (USB-C, SWD, LEDs).
    A sheet is either an overview (only sheet blocks and notes) or a leaf (only parts).
 3. **Every sheet has a title block and notes.** Fill in `title`, `date`, `rev`,
    `company` and add a bold heading plus short text notes on the sheet itself:
@@ -30,6 +31,15 @@ These rules apply to every schematic change, by humans and by agents.
    errors compared to the commit before.
 9. **The pins follow the devicetree** `boards/unimoc/drais/unimoc_drais.dts` in the unimoc
    repository. A pin change is made in both places.
+
+## The schematic is generated
+
+`scripts/schematic/build.py` writes every sheet and the sheet list of `drais.kicad_pro` from
+the KiCad 10 standard symbol libraries (`KICAD10_SYMBOL_DIR`, default
+`/usr/share/kicad/symbols`). Change the script and run it again
+(`python3 scripts/schematic/build.py` from the repository root) rather than editing the
+sheets by hand; the UUIDs are derived from names, so a rebuild keeps them. Then run the ERC
+and look at the PDF as below.
 
 ## Rules for refactors
 
